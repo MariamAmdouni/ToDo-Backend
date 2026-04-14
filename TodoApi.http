@@ -1,0 +1,34 @@
+﻿@TodoApi_HostAddress = http://localhost:5168
+
+POST {{TodoApi_HostAddress}}/todoitems
+Content-Type: application/json
+
+{
+  "name":"work",
+  "isComplete":false
+}
+###
+
+GET {{TodoApi_HostAddress}}/todoitems
+
+###
+
+GET {{TodoApi_HostAddress}}/todoitems/complete
+
+###
+
+GET {{TodoApi_HostAddress}}/todoitems/2
+
+###
+
+DELETE {{TodoApi_HostAddress}}/todoitems/2
+
+###
+
+PUT {{TodoApi_HostAddress}}/todoitems/2
+Content-Type: application/json
+{
+  "name":"work",
+  "isComplete":true
+}
+###
